@@ -5,7 +5,7 @@
 | Read data sets w/ encoding | `ioserver` | `{ "command": "readDataset", "dataset": "USER.PS", "encoding": "ISO8859-1" }` |
 | | `zowex` | `./zowex data-set view "USER.PS" --encoding "ISO8859-1"` |
 | Write data sets | `ioserver` | `{ "command": "writeDataset", "dataset": "USER.PS", "contents": "aGVsbG8gd29ybGQ=" }` |
-| | `zowex` | `./zowex data-set write dsn "USER.PS" "hello world"` |
+| | `zowex` | `./zowex data-set write dsn "USER.PS" <<< "hello world"` |
 | Write data sets w/ encoding | `ioserver` | _Not yet implemented_ |
 | | `zowex` | _Not yet implemented_ |
 | List data sets | `ioserver` | `{ "command": "listDatasets", "pattern": "USER.*" }` |
