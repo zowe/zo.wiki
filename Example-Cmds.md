@@ -1,7 +1,7 @@
 | Action | Layer | Command |
 | ------ | ----- | ------- |
 | Read data sets | `ioserver` | `{ "command": "readDataset", "dataset": "USER.PS" }` |
-| | `zowex` | `/zowex data-set view "USER.PS"` |
+| | `zowex` | `./zowex data-set view "USER.PS"` |
 | Read data sets w/ encoding | `ioserver` | `{ "command": "readDataset", "dataset": "USER.PS", "encoding": "ISO8859-1" }` |
 | | `zowex` | `./zowex data-set view "USER.PS" --encoding "ISO8859-1"` |
 | List data sets | `ioserver` | `{ "command": "listDatasets", "pattern": "USER.*" }` |
