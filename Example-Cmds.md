@@ -22,3 +22,5 @@
 | | `zowex` | `./zowex job list` |
 | List jobs by owner | `ioserver` | `{ "command": "listJobs", "owner": "USER" }` |
 | | `zowex` | `./zowex job list --owner USER` |
+| List spool files for job | `ioserver` | `{ "command": "listSpools", "owner": "USER", "jobId": "JOB01234" }` |
+| | `zowex` | `./zowex job list-files JOB01234` |
