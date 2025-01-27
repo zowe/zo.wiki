@@ -4,6 +4,10 @@
 | | `zowex` | `./zowex data-set view "USER.PS"` |
 | Read data sets w/ encoding | `ioserver` | `{ "command": "readDataset", "dataset": "USER.PS", "encoding": "ISO8859-1" }` |
 | | `zowex` | `./zowex data-set view "USER.PS" --encoding "ISO8859-1"` |
+| Read UNIX file | `ioserver` | `{ "command": "readFile", "path": "/u/users/user/aDirectory/file.txt" }` |
+| | `zowex` | `./zowex uss view "/u/users/user/aDirectory/file.txt"` |
+| Read UNIX file w/ encoding | `ioserver` | `{ "command": "readFile", "path": "/u/users/user/aDirectory/file.txt", "encoding": "ISO8859-1" }` |
+| | `zowex` | `./zowex uss view "/u/users/user/aDirectory/file.txt" --encoding "ISO8859-1"` |
 | Write data sets | `ioserver` | `{ "command": "writeDataset", "dataset": "USER.PS", "contents": "aGVsbG8gd29ybGQ=" }` |
 | | `zowex` | `./zowex data-set write dsn "USER.PS" <<< "hello world"` |
 | Write data sets w/ encoding | `ioserver` | _Not yet implemented_ |
